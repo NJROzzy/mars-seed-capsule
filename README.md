@@ -1,5 +1,7 @@
 # Mars Seed Capsule
 
+**Work in progress.** Live site coming soon.
+
 A one-way experiment concept: can Earth life grow, adapt, and eventually evolve on Mars?
 
 A large (~25 t) sealed habitat capsule carries an Earth environment (microbes, algae, water) to Mars on a single burn, lands pin-point using a screw-in penetrator pin, and then runs a staged experiment: sealed growth first, then gradual, controlled exposure to the Martian environment while collecting data. The capsule does not return. The goal is data that informs how Mars could one day be made habitable.
